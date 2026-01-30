@@ -1,12 +1,12 @@
 import React from 'react';
-import img from '../../assets/wallet2.webp';
+import img from '../../assets/img2.jpg';
 
 export default function WalletAd() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-orange-50 to-pink-50 p-8">
+    <div className="min-h-screen p-4">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
-        <div className="text-center mb-8">
+        <div className="text-center mb-14">
           <h1 className="text-sm text-gray-600 mb-2">Kazirhat Gallery</h1>
         </div>
 
@@ -15,7 +15,7 @@ export default function WalletAd() {
           {/* Left Side - Image */}
           <div className="flex justify-center">
             <div className="relative">
-              <div className="bg-white rounded-3xl shadow-2xl p-8 transform hover:scale-105 transition-transform duration-300">
+              <div className="rounded-3xl mb-18 transform hover:scale-105 transition-transform duration-300 md:h-[462px] md:w-[450px]">
                 <img 
                   src={img} 
                   alt="Wallet" 
@@ -43,17 +43,17 @@ export default function WalletAd() {
             <div className="space-y-4">
               <div className="flex items-start gap-3">
                 <span className="text-2xl">👨‍💼</span>
-                <p className="text-xl text-gray-700">ব্যবসায়ী-আর্টিসম্যাথী</p>
+                <p className="text-lg text-gray-700">ব্যবসায়ী-অফিসগামি</p>
               </div>
               
               <div className="flex items-start gap-3">
                 <span className="text-2xl">👰</span>
-                <p className="text-xl text-gray-700">মুহিপী</p>
+                <p className="text-lg text-gray-700">গৃহিণী</p>
               </div>
               
               <div className="flex items-start gap-3">
                 <span className="text-2xl">💎</span>
-                <p className="text-xl text-gray-700">ইউনিভার্সিটি কলেজ স্টুডেন্ট</p>
+                <p className="text-lg text-gray-700">ইউনিভার্সিটি কলেজ স্টুডেন্ট</p>
               </div>
 
               <p className="text-lg text-gray-600 mt-4 leading-relaxed">

@@ -1,85 +1,88 @@
 import React from 'react'
-import img from '../../assets/wallet1.webp'
+import img from '../../assets/img1.jpg';
 
 export default function MiniWalletCard() {
   return (
-     <div className="min-h-screen bg-gradient-to-br from-amber-50 to-orange-50 p-4 md:p-8">
-      <div className="max-w-7xl mx-auto">
+     <div className="min-h-screen p-4 md:p-8">
+      <div className="text-center mb-20">
+          <h1 className="text-sm text-gray-600 mb-2">Kazirhat Gallery</h1>
+        </div>
+      <div className="max-w-6xl mx-auto">
         <div className="grid md:grid-cols-2 gap-8 items-center">
           {/* Left Content Section */}
           <div className="space-y-6">
-            {/* Logo */}
-            <div className="flex items-center gap-2 mb-8">
-              <div className="w-12 h-12 bg-amber-900 rounded-lg flex items-center justify-center">
-                <svg className="w-8 h-8 text-amber-100" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-                </svg>
-              </div>
-              <span className="text-amber-900 font-medium">কাবিলা কালার</span>
-            </div>
 
-            {/* Heading */}
-            <h1 className="text-4xl md:text-5xl font-bold text-gray-900">
+            {/* Title */}
+            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
               কী আছে এই Mini-তে?
             </h1>
 
             {/* Features List */}
             <div className="space-y-4">
-              <div className="flex gap-4">
-                <div className="flex-shrink-0 w-10 h-10 bg-amber-900 rounded flex items-center justify-center">
-                  <svg className="w-6 h-6 text-amber-100" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4z" />
+              {/* Feature 1 */}
+              <div className="flex items-start gap-4">
+                <div className="bg-purple-900 p-3 rounded-lg flex-shrink-0">
+                  <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <rect x="3" y="6" width="18" height="13" rx="2" strokeWidth="2"/>
+                    <path d="M3 10h18" strokeWidth="2"/>
                   </svg>
                 </div>
-                <p className="text-gray-700 text-lg leading-relaxed">
-                  ৭টি কার্ড স্লট – হাইবের Easy-Access-এ সবচেয়ে বেশি ব্যবহৃত কার্ডটি রাইটসাইট রেখে কম্বিনা
+                <p className="text-gray-800 text-md leading-relaxed pt-1">
+                  ৭টি কার্ড স্লট – রাইডের Easy-Access-এ সবচেয়ে বেশি ব্যবহৃত কার্ডটি স্ট্যাট দেওয়া করুন।
                 </p>
               </div>
 
-              <div className="flex gap-4">
-                <div className="flex-shrink-0 w-10 h-10 bg-amber-900 rounded flex items-center justify-center">
-                  <svg className="w-6 h-6 text-amber-100" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4z" />
+              {/* Feature 2 */}
+              <div className="flex items-start gap-4">
+                <div className="bg-purple-900 p-3 rounded-lg flex-shrink-0">
+                  <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <rect x="3" y="6" width="18" height="13" rx="2" strokeWidth="2"/>
+                    <path d="M3 10h18" strokeWidth="2"/>
                   </svg>
                 </div>
-                <p className="text-gray-700 text-lg leading-relaxed">
+                <p className="text-gray-800 text-md leading-relaxed pt-1">
                   একটি ডেডিকেটেড কয়েন + চাবি + সিম-পিন পকেট – ছোট দরকারি জিনিস এক জায়গায়।
                 </p>
               </div>
 
-              <div className="flex gap-4">
-                <div className="flex-shrink-0 w-10 h-10 bg-amber-900 rounded flex items-center justify-center">
-                  <svg className="w-6 h-6 text-amber-100" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4z" />
+              {/* Feature 3 */}
+              <div className="flex items-start gap-4">
+                <div className="bg-purple-900 p-3 rounded-lg flex-shrink-0">
+                  <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <rect x="3" y="6" width="18" height="13" rx="2" strokeWidth="2"/>
+                    <path d="M3 10h18" strokeWidth="2"/>
                   </svg>
                 </div>
-                <p className="text-gray-700 text-lg leading-relaxed">
-                  ২টি ডকুমেন্ট সেকশন – আইডিটি, রশিদ বা ইজি করা কাগজ সাবধানে রাখুনা।
+                <p className="text-gray-800 text-md leading-relaxed pt-1">
+                  ১টি ডুয়েলস্লট সেকশন – আইডি, রশিদ রা ভীড় করা কাগজ সাবধানে রাখুন।
                 </p>
               </div>
 
-              <div className="flex gap-4">
-                <div className="flex-shrink-0 w-10 h-10 bg-amber-900 rounded flex items-center justify-center">
-                  <svg className="w-6 h-6 text-amber-100" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4z" />
+              {/* Feature 4 */}
+              <div className="flex items-start gap-4">
+                <div className="bg-purple-900 p-3 rounded-lg flex-shrink-0">
+                  <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <rect x="3" y="6" width="18" height="13" rx="2" strokeWidth="2"/>
+                    <path d="M3 10h18" strokeWidth="2"/>
                   </svg>
                 </div>
-                <p className="text-gray-700 text-lg leading-relaxed">
-                  বিরাট ক্যাশ ক্যাপাসিটি – ৪০,০০০ ৮সংজে ধরে, তবু শেইপ বদলায় না।
+                <p className="text-gray-800 text-md leading-relaxed pt-1">
+                  বিরাট ক্যাশ ক্যাপাসিটি – ৪০,০০০৳ সরাসরি ধরে, তবু শেষ মনালু না।
                 </p>
               </div>
             </div>
 
             {/* CTA Button */}
-            <button className="bg-amber-900 hover:bg-amber-800 text-white font-semibold px-8 py-4 rounded-lg shadow-lg transition-all duration-300 hover:shadow-xl mt-8">
-              এখনই অর্ডার করুন
-            </button>
+            <div className="pt-6">
+              <button className="bg-purple-900 hover:bg-purple-800 text-white font-semibold text-lg px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5">
+                এখনই অর্ডার করুন
+              </button>
+            </div>
           </div>
 
           {/* Right Image Section */}
           <div>
-            <img src={img} alt="ক্যাশব্যাক মিনি ওয়ালেট - বাদামী" />
+            <img src={img} alt="Mini Wallet" className="w-[403px] h-[500px] hover:scale-105 transition-transform duration-300 object-cover rounded-2xl" />
           </div>
         </div>
       </div>

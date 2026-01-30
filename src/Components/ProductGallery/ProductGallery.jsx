@@ -1,6 +1,11 @@
 import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
+import { Pagination } from 'swiper/modules';
+import './ProductGallery.css';
+
 import 'swiper/css';
+import 'swiper/css/pagination';
+
 import wallet1 from '../../assets/wallet1.webp';
 import wallet2 from '../../assets/wallet2.webp';
 import wallet3 from '../../assets/wallet3.webp';
@@ -41,14 +46,19 @@ const ProductGallery = () => {
   ];
 
   return (
-    <section className="py-12 bg-white">
+    <section className="py-12">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl font-bold text-center mb-8">
-          Extreme Mini - Kazirhat Element Series
+        <h2 className="text-3xl font-bold text-center mb-12">
+          Extreme Mini - <br /><br />
+          Kazirhat <span className="text-[#b9134f]">Element Series</span>
         </h2>
+
         <Swiper
+          className="mySwiper"
           spaceBetween={30}
           slidesPerView={1}
+          pagination={{ clickable: true }}
+          modules={[Pagination]}
           breakpoints={{
             640: { slidesPerView: 2 },
             1024: { slidesPerView: 3 },
@@ -56,13 +66,24 @@ const ProductGallery = () => {
         >
           {products.map((product) => (
             <SwiperSlide key={product.id}>
-              <div className="border rounded-lg p-6 hover:shadow-lg transition">
+              <div className="border rounded-lg p-4 mb-16 hover:shadow-lg transition">
                 <img src={product.image} alt={product.color} className="w-full" />
               </div>
             </SwiperSlide>
           ))}
         </Swiper>
       </div>
+
+      <div className="flex justify-center items-center text-center text-3xl mt-8">
+        বাংলাদেশের প্রিমিয়াম ন্যাচারাল মিলিং (সফট) লেদারে তৈরি মোলায়েম,<br />
+        টেকসই ও প্রিমিয়াম—দেশসেরা কারিগরদের হাতে বানানো।
+      </div>
+      <div className="flex justify-center items-center text-center mt-4">
+        <button className="bg-gradient-to-r from-purple-900 to-purple-800 hover:from-purple-800 hover:to-purple-700 text-white px-8 py-4 rounded-xl text-xl font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 mt-8">
+          এখনই অর্ডার করুন
+        </button>
+      </div>
+
     </section>
   );
 };
